@@ -8,7 +8,7 @@ Employee retention is one of the most important elements of a successful managem
 
 Hence, it is crucial to address the issues in the right manner in order to increase employee retention at junior levels.
 
-* Executive recruitment is an important step towards building up an effective workforce. It should be addressed in a proper manner by recruiting the right candidate through proper analysis of professional behavioural pattern and other related traits.
+* [Executive recruitment](http://www.globalhunt.in/executive-recruitment.html) is an important step towards building up an effective workforce. It should be addressed in a proper manner by recruiting the right candidate through proper analysis of professional behavioural pattern and other related traits.
 * Since compensation plays a significant role in this level of employment, it is better to set the standards at par with the current market statistics in order to reduce iteration. It will help in prevention of losing employees to competitors.
 * The compensation and increment packages should be reviewed at regular intervals so that it remains up date with the industry standards.
 * Flexibility should be promoted at these levels in order to provide a proper work and life balance to these employees. Often at these levels there are bulk tasks with pressed deadlines. Frequent scenarios like these might put off the enthusiasm to work.
